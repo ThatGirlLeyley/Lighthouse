@@ -77,7 +77,7 @@ Lighthouse is not affiliated with Nintendo.
 
 ## Licence
 
-Lighthouse is by **ThatGirlLeyley** ([@blankedblaze-a11y](https://github.com/blankedblaze-a11y)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). It is built with the AuroraOS SDK (GPL-3.0 by TeamAuroraOS). If you share Lighthouse or a changed version, credit ThatGirlLeyley and keep the GPL-3.0 licence.
+Lighthouse is by **ThatGirlLeyley** ([@ThatGirlLeyley](https://github.com/ThatGirlLeyley)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). It is built with the AuroraOS SDK (GPL-3.0 by TeamAuroraOS). If you share Lighthouse or a changed version, credit ThatGirlLeyley and keep the GPL-3.0 licence.
 
 ## ⭐ Star History
 
